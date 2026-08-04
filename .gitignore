@@ -1,0 +1,29 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+*.venv
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno / secretos
+.env
+*.env.local
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+
+# Herramientas / editores
+.vscode/
+.idea/
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
